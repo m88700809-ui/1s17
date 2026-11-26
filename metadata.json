@@ -1,0 +1,6 @@
+{
+  "name": "The Friend Album",
+  "description": "A cheerful little scrapbook for your friend group. Find a name and add a photo that stays in this browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
